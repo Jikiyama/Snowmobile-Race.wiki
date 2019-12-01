@@ -1,1 +1,1 @@
-Welcome to the Snowmobile-Race wiki!
+# Welcome to the Snowmobile-Race
